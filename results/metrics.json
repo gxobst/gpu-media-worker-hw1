@@ -1,0 +1,21 @@
+{
+  "model_id": "Efficient-Large-Model/Sana_Sprint_0.6B_1024px_diffusers",
+  "gpu_name": "NVIDIA L40S",
+  "n_assets": 10,
+  "startup_s": 4.1932,
+  "model_load_s": 5.0255,
+  "median_gen_s": 0.4385,
+  "mean_gen_s": 0.5522,
+  "per_item_s": [
+    1.6008,
+    0.4626,
+    0.4207,
+    0.4738,
+    0.4279,
+    0.4052,
+    0.4545,
+    0.4084,
+    0.4186,
+    0.4491
+  ]
+}
